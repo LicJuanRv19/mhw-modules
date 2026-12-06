@@ -1,0 +1,25 @@
+{
+    "format": 1,
+    "updatedAt": "2026-12-06T22:27:06.300838100Z",
+    "modules": [
+        {
+            "id": "tmohentai",
+            "name": "TMOHentai",
+            "site": "tmohentai.app",
+            "author": "MHW",
+            "description": "Portada, búsqueda, fichas y lector de TMOHentai.",
+            "version": "1.2.0",
+            "versionCode": 1,
+            "api": 1,
+            "url": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/dist/tmohentai-1.2.0.mhm",
+            "sha256": "2a933615e55af53c2834a1a94c895140b2b087aff06793a908e1284dabd8fc02",
+            "size": 139611,
+            "sig": "MEYCIQC4cAuyTfL2YyklRigGeL6uIcSgruT4ZNwmGaz55AW77wIhAPfF+npV/XdKQffqKB3yUZhVUKra4e24Di7yscUWU7vP",
+            "priority": 10,
+            "color": "#00E5FF",
+            "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/tmohentai.png",
+            "critical": false,
+            "changelog": "Primera versión como módulo descargable."
+        }
+    ]
+}

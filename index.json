@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "updatedAt": "2026-12-06T22:27:06.300838100Z",
+    "updatedAt": "2026-12-07T00:32:37.133205200Z",
     "modules": [
         {
             "id": "tmohentai",
@@ -20,6 +20,25 @@
             "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/tmohentai.png",
             "critical": false,
             "changelog": "Primera versión como módulo descargable."
+        },
+        {
+            "id": "dragontranslation",
+            "name": "DragonTranslation",
+            "site": "dragontranslation.org",
+            "author": "MHW",
+            "description": "Manhwas y manhuas +18 en español: portada, búsqueda, fichas y lector de DragonTranslation.",
+            "version": "1.0.0",
+            "versionCode": 1,
+            "api": 1,
+            "url": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/dist/dragontranslation-1.0.0.mhm",
+            "sha256": "3736020187edfd1cd6d9a8a2036c8002f7041ed73d20ebaf19e50b48778b80b9",
+            "size": 142979,
+            "sig": "MEQCIBpfddfq8u2BZsLot/67lkSiZ8IhcjvRYNRhP7kiRwr+AiAYpBt5QOO33SyNn8+UIUsKt9xEGg20MRVmOnchABfnRQ==",
+            "priority": 20,
+            "color": "#FB7185",
+            "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/dragontranslation.png",
+            "critical": false,
+            "changelog": "Primera versión."
         }
     ]
 }

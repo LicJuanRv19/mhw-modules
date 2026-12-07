@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "updatedAt": "2026-12-07T02:32:50.188946300Z",
+    "updatedAt": "2026-12-07T23:05:47.942917900Z",
     "modules": [
         {
             "id": "tmohentai",
@@ -77,6 +77,25 @@
             "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/vermangasporno.png",
             "critical": false,
             "changelog": "Ver más en cada sección del inicio con todas las páginas, y sección al azar con tandas nuevas sin fin."
+        },
+        {
+            "id": "zonatmo",
+            "name": "ZonaTMO",
+            "site": "zonatmo.org",
+            "author": "MHW",
+            "description": "Manga, manhwa y manhua en español: últimas subidas, populares, lo más leído, búsqueda, fichas y lector de ZonaTMO.",
+            "version": "1.0.0",
+            "versionCode": 1,
+            "api": 1,
+            "url": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/dist/zonatmo-1.0.0.mhm",
+            "sha256": "9fa3d138f5aa34819c3c770af1edd750ddc4f3e4dab607577a38469a853813fa",
+            "size": 146559,
+            "sig": "MEUCIDO07UgNiINjIa+GreAhJh78oSSYwkQrAz5CMESReRwbAiEAkfg/8V3AY0t9fJYwVY78+h01IycJKqNYA9zeIPfiJZQ=",
+            "priority": 50,
+            "color": "#4E9BFF",
+            "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/zonatmo.png",
+            "critical": false,
+            "changelog": "Primera versión."
         }
     ]
 }

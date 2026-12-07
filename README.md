@@ -15,11 +15,10 @@ está en este repositorio ni en el de la app.
 
 ## Publicar una versión
 
-Desde el proyecto de la app (MHW), tras subir `version` y `versionCode` en
+Desde el proyecto de la app (MHW)  `version` y `versionCode` en
 `modules/<id>/src/main/module/manifest.json`:
 
 ```
 ./gradlew publishModules
 ```
 
-Después, commit y push de este repositorio.

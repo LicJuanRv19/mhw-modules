@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "updatedAt": "2026-12-07T01:19:59.998830800Z",
+    "updatedAt": "2026-12-07T01:36:01.526509700Z",
     "modules": [
         {
             "id": "tmohentai",
@@ -46,18 +46,18 @@
             "site": "topcomicporno.com",
             "author": "MHW",
             "description": "Mangas, manhwas y cómics +18 en español: tendencias, búsqueda, fichas y lector de TopComicPorno.",
-            "version": "1.0.0",
-            "versionCode": 1,
+            "version": "1.0.1",
+            "versionCode": 2,
             "api": 1,
-            "url": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/dist/topcomicporno-1.0.0.mhm",
-            "sha256": "55fc113e2406f4b22bc4efc8b582bbce5f0c816a737ec96f136e78b18407e897",
-            "size": 133865,
-            "sig": "MEUCIHFsURVlUrgBfsn+gP2zGKDya8whMBvDjnB4OeM3jkPBAiEAmxy4JYUHyIT+dE3+CTW8l6WYGbbk0/zB243Ixj2nA+8=",
+            "url": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/dist/topcomicporno-1.0.1.mhm",
+            "sha256": "091474bcdce0fa168c560f389e4b7ad25684d9058975a6037eefba619579db4f",
+            "size": 138867,
+            "sig": "MEYCIQDWoi85kqjxDXhNWk4t/TVTQHUOWrDtghL4l4dF0CXvsgIhAI8jtf7sx8oO+nVxCb3Ha2guaAD37vGrdVFKDO86dAG4",
             "priority": 30,
             "color": "#FF6FB5",
             "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/topcomicporno.png",
             "critical": false,
-            "changelog": "Primera versión."
+            "changelog": "Arregla las páginas de los capítulos que no se mostraban: lector #readerarea, CDN, carga diferida, fondos CSS y páginas en el JavaScript del lector."
         }
     ]
 }

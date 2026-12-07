@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "updatedAt": "2026-12-07T01:36:01.526509700Z",
+    "updatedAt": "2026-12-07T01:48:51.460023Z",
     "modules": [
         {
             "id": "tmohentai",
@@ -58,6 +58,25 @@
             "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/topcomicporno.png",
             "critical": false,
             "changelog": "Arregla las páginas de los capítulos que no se mostraban: lector #readerarea, CDN, carga diferida, fondos CSS y páginas en el JavaScript del lector."
+        },
+        {
+            "id": "vermangasporno",
+            "name": "VerMangasPorno",
+            "site": "vermangasporno.com",
+            "author": "MHW",
+            "description": "Doujins y mangas +18 en español: últimos, búsqueda, fichas con número de páginas y lector de VerMangasPorno.",
+            "version": "1.0.0",
+            "versionCode": 1,
+            "api": 1,
+            "url": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/dist/vermangasporno-1.0.0.mhm",
+            "sha256": "d0bce672bd79bbc0e030c547296cf589ed9c2007ed3a8d6252d85e0300fefd46",
+            "size": 145287,
+            "sig": "MEYCIQCGGkgb0Eb5n0JtkAdKW0fO3wuFkh/fGCmoFsAaAvFpdwIhAMPXa//dBEVsaEM80jZ1Bq1dvDrQnu/M59/SnysQL0u+",
+            "priority": 40,
+            "color": "#F43F5E",
+            "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/vermangasporno.png",
+            "critical": false,
+            "changelog": "Primera versión."
         }
     ]
 }

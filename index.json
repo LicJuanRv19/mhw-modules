@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "updatedAt": "2026-12-08T03:05:06.334471100Z",
+    "updatedAt": "2026-12-08T21:05:05.041775200Z",
     "modules": [
         {
             "id": "tmohentai",
@@ -134,6 +134,25 @@
             "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/ikuhentai.png",
             "critical": false,
             "changelog": "Si la portada llega sin obras, se carga con el navegador de la app; si sigue vacía, el error dice qué página llegó."
+        },
+        {
+            "id": "m440",
+            "name": "M440",
+            "site": "m440.in",
+            "author": "MHW",
+            "description": "Manga, manhwa y hentai en español: actualizaciones populares y últimas, búsqueda, fichas con géneros y todos los capítulos, y lector de m440.in.",
+            "version": "1.0.0",
+            "versionCode": 1,
+            "api": 1,
+            "url": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/dist/m440-1.0.0.mhm",
+            "sha256": "e5590f201ac98e0c357a341f423a5c05431faa07c35867ce9f84c95761e9d8a8",
+            "size": 150541,
+            "sig": "MEQCIEQeNQPVLE0phbcpCAODMOsInVuBGL/4jHxSjCJqmB5FAiBmRW9qKnqhTIkkl7yC+OTntHr8/5k+4/FJ/0oJK1EbEA==",
+            "priority": 80,
+            "color": "#E42D59",
+            "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/m440.png",
+            "critical": false,
+            "changelog": "Primera versión."
         }
     ]
 }

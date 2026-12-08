@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "updatedAt": "2026-12-08T02:58:21.405850200Z",
+    "updatedAt": "2026-12-08T03:05:06.334471100Z",
     "modules": [
         {
             "id": "tmohentai",
@@ -122,18 +122,18 @@
             "site": "ikuhentai.net",
             "author": "MHW",
             "description": "Mangas y doujins hentai en español: últimos, más vistos, mejor valorados, búsqueda, fichas con géneros y etiquetas, y lector de ikuhentai.net.",
-            "version": "1.0.1",
-            "versionCode": 2,
+            "version": "1.0.2",
+            "versionCode": 3,
             "api": 1,
-            "url": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/dist/ikuhentai-1.0.1.mhm",
-            "sha256": "eff440f4ec49a17d22854fd302417cf86c695ab2e4813c6e8bb0f0ee9387c30d",
-            "size": 166232,
-            "sig": "MEUCIALQ12srwdczryqheEh7tNeo41zrGj0I6dDij/XigZo2AiEA/M3AawmkJG1N0+C9edQHV9AY4/YBBJYqGHw+Sl2PVoQ=",
+            "url": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/dist/ikuhentai-1.0.2.mhm",
+            "sha256": "459852e95d36df4a5e0c3cb7756cba61ebadbaf4fa40e2d0add75faaf8636317",
+            "size": 166851,
+            "sig": "MEUCIH76PJvTlpWXXYBi+JW++uBnJqY5aq2A3K7TF4EzB7TWAiEAioGKJPaYtQDfNR/ScE0uop0kItCJkiX990XxZOlsB7U=",
             "priority": 70,
             "color": "#E11D48",
             "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/ikuhentai.png",
             "critical": false,
-            "changelog": "El inicio muestra el error real de la red (o la comprobación de Cloudflare) en vez de «el sitio no devolvió contenido»."
+            "changelog": "Si la portada llega sin obras, se carga con el navegador de la app; si sigue vacía, el error dice qué página llegó."
         }
     ]
 }

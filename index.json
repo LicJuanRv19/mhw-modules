@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "updatedAt": "2026-12-08T22:36:21.40864200Z",
+    "updatedAt": "2026-12-08T23:21:07.600614300Z",
     "modules": [
         {
             "id": "tmohentai",
@@ -151,6 +151,25 @@
             "priority": 80,
             "color": "#E42D59",
             "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/m440.png",
+            "critical": false,
+            "changelog": "Primera versión."
+        },
+        {
+            "id": "plotnofansub",
+            "name": "PlotNoFanSub",
+            "site": "plotnofansub.com",
+            "author": "MHW",
+            "description": "Manga y hentai en español de PlotNoFanSub: últimos capítulos, populares, más vistos, búsqueda, fichas con todos los capítulos y lector.",
+            "version": "1.0.0",
+            "versionCode": 1,
+            "api": 1,
+            "url": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/dist/plotnofansub-1.0.0.mhm",
+            "sha256": "5f0d19d9cbc1c5ebd5bc779cca2963e2b89381bd01af79bdfed5eda5def44d0e",
+            "size": 185195,
+            "sig": "MEUCIQDcnVpNlj6CmQJz5+ATimwns/eLKj+1ovp5Ek/Np63lWQIgdArfv/DIeyzi88BNMDC/Zdq5DJTtybwO26OcBn2E5y0=",
+            "priority": 90,
+            "color": "#4F7CC4",
+            "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/plotnofansub.png",
             "critical": false,
             "changelog": "Primera versión."
         }

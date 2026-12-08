@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "updatedAt": "2026-12-08T01:28:40.356921100Z",
+    "updatedAt": "2026-12-08T02:53:46.487482200Z",
     "modules": [
         {
             "id": "tmohentai",
@@ -113,6 +113,25 @@
             "priority": 60,
             "color": "#A855F7",
             "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/vermangas.png",
+            "critical": false,
+            "changelog": "Primera versión."
+        },
+        {
+            "id": "ikuhentai",
+            "name": "IkuHentai",
+            "site": "ikuhentai.net",
+            "author": "MHW",
+            "description": "Mangas y doujins hentai en español: últimos, más vistos, mejor valorados, búsqueda, fichas con géneros y etiquetas, y lector de ikuhentai.net.",
+            "version": "1.0.0",
+            "versionCode": 1,
+            "api": 1,
+            "url": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/dist/ikuhentai-1.0.0.mhm",
+            "sha256": "eb802f0d5085346337068314019e91571b504fb6c34ef3d1272de97824c42f37",
+            "size": 166135,
+            "sig": "MEYCIQDdso7RW6Kyq3At0gdX2fzunA61b+bZvG2IwcDvWxmNlAIhAJ+7WlALr5SyFfGSXDxmdCsBKWQYArscF+SDNuNu08Tn",
+            "priority": 70,
+            "color": "#E11D48",
+            "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/ikuhentai.png",
             "critical": false,
             "changelog": "Primera versión."
         }

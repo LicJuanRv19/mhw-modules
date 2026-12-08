@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "updatedAt": "2026-12-07T23:05:47.942917900Z",
+    "updatedAt": "2026-12-08T01:28:40.356921100Z",
     "modules": [
         {
             "id": "tmohentai",
@@ -94,6 +94,25 @@
             "priority": 50,
             "color": "#4E9BFF",
             "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/zonatmo.png",
+            "critical": false,
+            "changelog": "Primera versión."
+        },
+        {
+            "id": "vermangas",
+            "name": "Ver-Mangas-Porno",
+            "site": "ver-mangas-porno.com",
+            "author": "MHW",
+            "description": "Doujins y mangas +18 en español: últimos, sin censura, full color, búsqueda, fichas con etiquetas y lector de ver-mangas-porno.com.",
+            "version": "1.0.0",
+            "versionCode": 1,
+            "api": 1,
+            "url": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/dist/vermangas-1.0.0.mhm",
+            "sha256": "ccf59feb9e54a8614c223968c87fdc9e9e1a82976786ca70c9d958c7e8b4f6ed",
+            "size": 145441,
+            "sig": "MEUCIQCD8dudU+3lFVHzejnlcwb1aXN9vtuAZqO3sA+jWvzKnQIgPifH6OqaFbnawlOQ0r5KgrpDTIMulirMFfy4jH9UOKw=",
+            "priority": 60,
+            "color": "#A855F7",
+            "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/vermangas.png",
             "critical": false,
             "changelog": "Primera versión."
         }

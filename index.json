@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "updatedAt": "2026-12-09T01:09:50.934030400Z",
+    "updatedAt": "2026-12-09T23:21:28.562190400Z",
     "modules": [
         {
             "id": "zonatmo",
@@ -172,6 +172,25 @@
             "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/vermangasporno.png",
             "critical": false,
             "changelog": "Nuevo orden en el gestor de módulos."
+        },
+        {
+            "id": "submanhwa",
+            "name": "SubManhwa",
+            "site": "submanhwa.com",
+            "author": "MHW",
+            "description": "Manhwa, manga y manhua en español de SubManhwa: más vistos, últimas actualizaciones (+18, manga, shoujo, BL, cómic), búsqueda, fichas con todos los capítulos y lector.",
+            "version": "1.0.0",
+            "versionCode": 1,
+            "api": 1,
+            "url": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/dist/submanhwa-1.0.0.mhm",
+            "sha256": "8f67492a4e7da7abc4950f530d21541c9d1ac5aaf100e89b09ae54cc5ce5a800",
+            "size": 190009,
+            "sig": "MEQCIDx3V31nZkfJR+aZu71Tl+yOHzqxfHmlogAdsotur8ZAAiAqccXOfEu1Au7bQrx6hEw5lamv1/TJU2Pn/3vCKU5e8A==",
+            "priority": 100,
+            "color": "#8B5CF6",
+            "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/submanhwa.png",
+            "critical": false,
+            "changelog": "Primera versión."
         }
     ]
 }

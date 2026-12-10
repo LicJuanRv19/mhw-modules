@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "updatedAt": "2026-12-10T03:27:39.135303100Z",
+    "updatedAt": "2026-12-10T03:38:27.555327700Z",
     "modules": [
         {
             "id": "zonatmo",
@@ -207,19 +207,19 @@
             "name": "Saitou Translations",
             "site": "saitoutl.com",
             "author": "MHW",
-            "description": "Novelas ligeras en español de Saitou Translations: novelas de la portada, búsqueda por título, fichas con capítulos por volumen y lector de texto con ilustraciones.",
-            "version": "1.0.2",
-            "versionCode": 3,
+            "description": "Novelas ligeras en español de Saitou Translations: portada por secciones, catálogo completo, búsqueda por título, fichas con capítulos por volumen y lector de texto con ilustraciones.",
+            "version": "1.0.3",
+            "versionCode": 4,
             "api": 2,
-            "url": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/dist/saitoutl-1.0.2.mhm",
-            "sha256": "febb9623da035a78d64857f0f143509b20d991882d89b12ee1b835b944fe1fdc",
-            "size": 222672,
-            "sig": "MEUCIGxAu8dDa46KgtdZ1oH4tDHIK8RbktkAxqZXnAGYqS5DAiEAm+q+9HUnlpJnNGAnpj1sefeYGB33o7ly5YBpdbenIxY=",
+            "url": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/dist/saitoutl-1.0.3.mhm",
+            "sha256": "37b57ff3a9112e6a83a973e19cf3a10eeff3e18a2b184147946abb153a7ad860",
+            "size": 222684,
+            "sig": "MEYCIQCIVoTjGtpzCrIP2EqRP+mYSIwGRATkn6u++bbDls16lwIhAIH3O2LYolG0adG/bkKMkoXykWZ1VaSx0OjndJ7P61PI",
             "priority": 100,
             "color": "#F59E0B",
             "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/saitoutl.png",
             "critical": false,
-            "changelog": "Inicio: las diapositivas del carrusel ya no salen como secciones y \"Ver capítulos\" no es un título.",
+            "changelog": "\"Ver todo\" y la búsqueda usan el catálogo completo (/buscar) en vez de solo las novelas de la portada.",
             "kind": "novel"
         },
         {

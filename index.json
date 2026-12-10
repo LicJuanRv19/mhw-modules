@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "updatedAt": "2026-12-10T02:34:11.525452100Z",
+    "updatedAt": "2026-12-10T03:12:21.377255Z",
     "modules": [
         {
             "id": "zonatmo",
@@ -198,6 +198,26 @@
             "priority": 100,
             "color": "#E8336D",
             "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/novelasligeras.png",
+            "critical": false,
+            "changelog": "Primera versión.",
+            "kind": "novel"
+        },
+        {
+            "id": "saitoutl",
+            "name": "Saitou Translations",
+            "site": "saitoutl.com",
+            "author": "MHW",
+            "description": "Novelas ligeras en español de Saitou Translations: novelas de la portada, búsqueda por título, fichas con capítulos por volumen y lector de texto con ilustraciones.",
+            "version": "1.0.0",
+            "versionCode": 1,
+            "api": 2,
+            "url": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/dist/saitoutl-1.0.0.mhm",
+            "sha256": "dbe4c5478d3d6b4d54c6ddab3c70c6ce003be0146fc135e7ef5cc188ace08bd4",
+            "size": 220903,
+            "sig": "MEUCIQD4TliyVuUgq9he41oKaA5uaDaKVhpjlrjk9DTM8Im9/QIgWQXXScYsyK9GpiIBHv4vX2SHSh1Ybo28mXwEp6H25XI=",
+            "priority": 100,
+            "color": "#F59E0B",
+            "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/saitoutl.png",
             "critical": false,
             "changelog": "Primera versión.",
             "kind": "novel"

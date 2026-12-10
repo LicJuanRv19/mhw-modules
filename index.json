@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "updatedAt": "2026-12-09T23:21:28.562190400Z",
+    "updatedAt": "2026-12-10T02:34:11.525452100Z",
     "modules": [
         {
             "id": "zonatmo",
@@ -19,7 +19,8 @@
             "color": "#4E9BFF",
             "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/zonatmo.png",
             "critical": false,
-            "changelog": "Nuevo orden en el gestor de módulos."
+            "changelog": "Nuevo orden en el gestor de módulos.",
+            "kind": "manga"
         },
         {
             "id": "tmohentai",
@@ -38,7 +39,8 @@
             "color": "#00E5FF",
             "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/tmohentai.png",
             "critical": false,
-            "changelog": "Nuevo orden en el gestor de módulos."
+            "changelog": "Nuevo orden en el gestor de módulos.",
+            "kind": "manga"
         },
         {
             "id": "dragontranslation",
@@ -57,7 +59,8 @@
             "color": "#FB7185",
             "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/dragontranslation.png",
             "critical": false,
-            "changelog": "Nuevo orden en el gestor de módulos."
+            "changelog": "Nuevo orden en el gestor de módulos.",
+            "kind": "manga"
         },
         {
             "id": "plotnofansub",
@@ -76,7 +79,8 @@
             "color": "#4F7CC4",
             "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/plotnofansub.png",
             "critical": false,
-            "changelog": "Nuevo orden en el gestor de módulos."
+            "changelog": "Nuevo orden en el gestor de módulos.",
+            "kind": "manga"
         },
         {
             "id": "m440",
@@ -95,7 +99,8 @@
             "color": "#E42D59",
             "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/m440.png",
             "critical": false,
-            "changelog": "Nuevo orden en el gestor de módulos."
+            "changelog": "Nuevo orden en el gestor de módulos.",
+            "kind": "manga"
         },
         {
             "id": "ikuhentai",
@@ -114,7 +119,8 @@
             "color": "#E11D48",
             "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/ikuhentai.png",
             "critical": false,
-            "changelog": "Nuevo orden en el gestor de módulos."
+            "changelog": "Nuevo orden en el gestor de módulos.",
+            "kind": "manga"
         },
         {
             "id": "vermangas",
@@ -133,7 +139,8 @@
             "color": "#A855F7",
             "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/vermangas.png",
             "critical": false,
-            "changelog": "Nuevo orden en el gestor de módulos."
+            "changelog": "Nuevo orden en el gestor de módulos.",
+            "kind": "manga"
         },
         {
             "id": "topcomicporno",
@@ -152,7 +159,8 @@
             "color": "#FF6FB5",
             "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/topcomicporno.png",
             "critical": false,
-            "changelog": "Nuevo orden en el gestor de módulos."
+            "changelog": "Nuevo orden en el gestor de módulos.",
+            "kind": "manga"
         },
         {
             "id": "vermangasporno",
@@ -171,7 +179,28 @@
             "color": "#F43F5E",
             "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/vermangasporno.png",
             "critical": false,
-            "changelog": "Nuevo orden en el gestor de módulos."
+            "changelog": "Nuevo orden en el gestor de módulos.",
+            "kind": "manga"
+        },
+        {
+            "id": "novelasligeras",
+            "name": "NOVA Novelas Ligeras",
+            "site": "novelasligeras.net",
+            "author": "MHW",
+            "description": "Novelas ligeras y novelas web en español de NOVA: últimas actualizadas, populares, búsqueda, fichas con todos los capítulos por volumen y lector de texto con ilustraciones.",
+            "version": "1.0.0",
+            "versionCode": 1,
+            "api": 2,
+            "url": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/dist/novelasligeras-1.0.0.mhm",
+            "sha256": "051f8ee92f34ac2279e796eae7694829c13855b11a0d520a4581df54c7596e26",
+            "size": 168296,
+            "sig": "MEUCIHwrlpU+ZyMnI7MJOR/oGan4NvyerErhHoTS2fULsOUwAiEArTjr6sP9i2YVxJFIbfh2aZI+qrRpfPUtuTJciq+3qRY=",
+            "priority": 100,
+            "color": "#E8336D",
+            "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/novelasligeras.png",
+            "critical": false,
+            "changelog": "Primera versión.",
+            "kind": "novel"
         },
         {
             "id": "submanhwa",
@@ -190,7 +219,8 @@
             "color": "#8B5CF6",
             "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/submanhwa.png",
             "critical": false,
-            "changelog": "Primera versión."
+            "changelog": "Primera versión.",
+            "kind": "manga"
         }
     ]
 }

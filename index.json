@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "updatedAt": "2026-12-10T03:38:27.555327700Z",
+    "updatedAt": "2026-12-12T21:18:28.459510Z",
     "modules": [
         {
             "id": "zonatmo",
@@ -148,18 +148,18 @@
             "site": "topcomicporno.com",
             "author": "MHW",
             "description": "Mangas, manhwas y cómics +18 en español: tendencias, búsqueda, fichas y lector de TopComicPorno.",
-            "version": "1.0.2",
-            "versionCode": 3,
+            "version": "1.0.3",
+            "versionCode": 4,
             "api": 1,
-            "url": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/dist/topcomicporno-1.0.2.mhm",
-            "sha256": "6aa6fa782255266e53f6043b6afae9b1c2c04e21b7b54aaa4dc8f0fcf1fa7be3",
-            "size": 138798,
-            "sig": "MEUCIQDUVEafHpPN5h/fhJannYFIdvhPESiKtqcBWxW4bWBCLQIgGSx5bJHcquwD3Lm6ZfazphCqL5ArIZzEU/QATQC3oxg=",
+            "url": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/dist/topcomicporno-1.0.3.mhm",
+            "sha256": "5a4722a89bbab60d6752891cf36a7dcef55122f63bda9f8b31a98919de4f68cd",
+            "size": 139232,
+            "sig": "MEUCIHAUZ5f0hRhbbGoNnv8xqFUJ5xeTdG3HWQuW9p7ZDGvrAiEA8mrtkEgt1nbN6538kF5wJNGSfa8L4lCaM8OIuHf5LCc=",
             "priority": 80,
             "color": "#FF6FB5",
             "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/topcomicporno.png",
             "critical": false,
-            "changelog": "Nuevo orden en el gestor de módulos.",
+            "changelog": "La portada sigue funcionando cuando los listados del sitio fallan (error 500): muestra las obras de la portada del sitio.",
             "kind": "manga"
         },
         {

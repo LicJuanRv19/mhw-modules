@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "updatedAt": "2026-12-16T13:57:21.880075700Z",
+    "updatedAt": "2026-12-16T14:18:21.433440100Z",
     "modules": [
         {
             "id": "novelasligeras",
@@ -241,6 +241,26 @@
             "critical": false,
             "changelog": "Primera versión.",
             "kind": "novel"
+        },
+        {
+            "id": "ichijoured",
+            "name": "Ichijou Red Translations",
+            "site": "h-red.ichijoutranslations.com",
+            "author": "MHW",
+            "description": "Doujinshi y manga hentai en español de Ichijou Red Translations: últimos capítulos y nuevas historias, catálogo con búsqueda, fichas con capítulos y lector.",
+            "version": "1.0.0",
+            "versionCode": 1,
+            "api": 1,
+            "url": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/dist/ichijoured-1.0.0.mhm",
+            "sha256": "32e2b676bdda24cf67b1e8d3fedd0e8d3639eb2a2360e4fe6eb90e6a0b45e56b",
+            "size": 94641,
+            "sig": "MEYCIQDtPz1pFYY7u4MYDqXk1yuqbN03dSc6GCzVOLdF0bJkrwIhANOfJSFtyMILRGJQ9Pll+hc4nNjjbX1695k1g6AU+C4q",
+            "priority": 100,
+            "color": "#DC2626",
+            "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/ichijoured.png",
+            "critical": false,
+            "changelog": "Primera versión.",
+            "kind": "manga"
         },
         {
             "id": "saitoutl",

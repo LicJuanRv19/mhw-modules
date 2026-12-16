@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "updatedAt": "2026-12-16T14:18:21.433440100Z",
+    "updatedAt": "2026-12-16T15:02:10.612013900Z",
     "modules": [
         {
             "id": "novelasligeras",
@@ -108,18 +108,18 @@
             "site": "plotnofansub.com",
             "author": "MHW",
             "description": "Manga y hentai en español de PlotNoFanSub: últimos capítulos, populares, más vistos, búsqueda, fichas con todos los capítulos y lector.",
-            "version": "1.0.2",
-            "versionCode": 3,
+            "version": "1.0.3",
+            "versionCode": 4,
             "api": 1,
-            "url": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/dist/plotnofansub-1.0.2.mhm",
-            "sha256": "c8e7a776b00dd1b73185322e28ba795b3c228cdeca9c17a38e92732d14e02f9e",
-            "size": 185209,
-            "sig": "MEQCIF0Qrn1TY0wG4dwNtwVkQHlRulbBbUQp4PQGgBkBHzrPAiABOK4c6YOmars80OVi+DvegO3VMREr4ZVC29rRcBaC3Q==",
+            "url": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/dist/plotnofansub-1.0.3.mhm",
+            "sha256": "300e135bcfd6d88121ba50b2d026b92144790bc6f9ea609d3ff5524d58174303",
+            "size": 185445,
+            "sig": "MEUCIQDWwtuNqYt0HoZnYUdU/GHdyZ1fgcmEgq85dUfHnL1uZQIgJVJF74/m8uGXY6IpY9RQeIUTF3r4cyl1/ous55Cm6Lw=",
             "priority": 40,
             "color": "#4F7CC4",
             "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/plotnofansub.png",
             "critical": false,
-            "changelog": "Nuevo orden en el gestor de módulos.",
+            "changelog": "Sin conexión ya no se pierde la ficha guardada de una obra.",
             "kind": "manga"
         },
         {

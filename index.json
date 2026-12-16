@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "updatedAt": "2026-12-16T03:07:33.582484200Z",
+    "updatedAt": "2026-12-16T13:49:06.408198Z",
     "modules": [
         {
             "id": "zonatmo",
@@ -201,6 +201,26 @@
             "critical": false,
             "changelog": "Nuevo orden en el gestor de módulos.",
             "kind": "manga"
+        },
+        {
+            "id": "ichijou",
+            "name": "Ichijou Translations",
+            "site": "ichijoutranslations.com",
+            "author": "MHW",
+            "description": "Novelas ligeras y web novels en español de Ichijou Translations: últimos capítulos, nuevas historias y populares, catálogo con búsqueda, fichas con capítulos por volumen y lector de texto con ilustraciones.",
+            "version": "1.0.0",
+            "versionCode": 1,
+            "api": 2,
+            "url": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/dist/ichijou-1.0.0.mhm",
+            "sha256": "c4de74fa2102d30e2d69650fa54b38980a8b269ae88bc3ec5e617d4117e20fd4",
+            "size": 214603,
+            "sig": "MEQCIFdIVCpx+I1SfKRhr/344HATf2S/0VAPK0iWUeO1x9MVAiBA+vWonFYWqshADXw/62viYazmdewR7omp6NhzVIWPrw==",
+            "priority": 100,
+            "color": "#8B5CF6",
+            "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/ichijou.png",
+            "critical": false,
+            "changelog": "Primera versión.",
+            "kind": "novel"
         },
         {
             "id": "novelasligeras",

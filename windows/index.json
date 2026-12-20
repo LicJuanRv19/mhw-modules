@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updatedAt": "2026-12-18T20:28:35.4030966Z",
+  "updatedAt": "2026-12-20T16:47:23.1658732Z",
   "modules": [
     {
       "id": "novelasligeras",
@@ -238,6 +238,26 @@
       "priority": 100,
       "color": "#DC2626",
       "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/windows/icons/ichijoured.png",
+      "critical": false,
+      "changelog": "Primera versi\u00F3n para Windows.",
+      "kind": "manga"
+    },
+    {
+      "id": "manhwaweb",
+      "name": "ManhwaWeb",
+      "site": "manhwaweb.com",
+      "author": "MHW",
+      "description": "Manhwas, mangas y manhuas en espa\u00F1ol y raw de ManhwaWeb: \u00FAltimos cap\u00EDtulos, obras nuevas y m\u00E1s vistas, biblioteca con b\u00FAsqueda, fichas con cap\u00EDtulos y lector.",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "api": 1,
+      "url": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/windows/dist/manhwaweb-1.0.0.mhmw",
+      "sha256": "08616458ee5c4d2281cb4f010a344b95e60835eb7a383e306fcf4c822d1106af",
+      "size": 611188,
+      "sig": "MEUCIGPE\u002BQHDm7wihTTM4VCn9iaZaWodhIRE0xIBSg6MU58AAiEAp7FbfFNepMMbVfXZLavAR\u002B15zBHzDIiJyJ0tfH2A/ws=",
+      "priority": 100,
+      "color": "#14B8A6",
+      "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/windows/icons/manhwaweb.png",
       "critical": false,
       "changelog": "Primera versi\u00F3n para Windows.",
       "kind": "manga"

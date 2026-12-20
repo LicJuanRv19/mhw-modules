@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "updatedAt": "2026-12-16T15:02:10.612013900Z",
+    "updatedAt": "2026-12-20T16:37:15.962775300Z",
     "modules": [
         {
             "id": "novelasligeras",
@@ -258,6 +258,26 @@
             "priority": 100,
             "color": "#DC2626",
             "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/ichijoured.png",
+            "critical": false,
+            "changelog": "Primera versión.",
+            "kind": "manga"
+        },
+        {
+            "id": "manhwaweb",
+            "name": "ManhwaWeb",
+            "site": "manhwaweb.com",
+            "author": "MHW",
+            "description": "Manhwas, mangas y manhuas en español y raw de ManhwaWeb: últimos capítulos, obras nuevas y más vistas, biblioteca con búsqueda, fichas con capítulos y lector.",
+            "version": "1.0.0",
+            "versionCode": 1,
+            "api": 1,
+            "url": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/dist/manhwaweb-1.0.0.mhm",
+            "sha256": "af5189089c303ba919d438b64f3ce9ee96d7e09087edc0e092ade3b2f2056132",
+            "size": 30464,
+            "sig": "MEUCIA2agmvlQX3G2uAGYYgKfk3A3TGCW6tV4LCIcXrxksmYAiEAxHWG4W2jM8J0kXiuonraEYiPCR2kdbYgKxsnRsvalkg=",
+            "priority": 100,
+            "color": "#14B8A6",
+            "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/manhwaweb.png",
             "critical": false,
             "changelog": "Primera versión.",
             "kind": "manga"

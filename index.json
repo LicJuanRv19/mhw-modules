@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "updatedAt": "2026-12-26T14:11:33.687982Z",
+    "updatedAt": "2026-12-27T16:46:41.006073900Z",
     "modules": [
         {
             "id": "novelasligeras",
@@ -200,6 +200,26 @@
             "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/vermangasporno.png",
             "critical": false,
             "changelog": "Nuevo orden en el gestor de módulos.",
+            "kind": "manga"
+        },
+        {
+            "id": "falcoscan",
+            "name": "Falco Scan",
+            "site": "falcoscan.net",
+            "author": "MHW",
+            "description": "Manhwas y webtoons en español de Falco Scan: destacados, actualizados y recomendados, catálogo completo con búsqueda, fichas con capítulos y lector.",
+            "version": "1.0.0",
+            "versionCode": 1,
+            "api": 3,
+            "url": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/dist/falcoscan-1.0.0.mhm",
+            "sha256": "cff584d97e8aa2285e20cffed0ca784b5b442638579a56ef9c8156ed7955fdb3",
+            "size": 137374,
+            "sig": "MEUCIQCJnmOlUwcMJIvdGuLZFMZ3EucoxqLFZHS3lUphUh473AIgZzjL/6ZRPY/L56BshE9qwfv5eNfXTXMAsshmcDTn+Pg=",
+            "priority": 100,
+            "color": "#E2154E",
+            "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/falcoscan.png",
+            "critical": false,
+            "changelog": "Primera versión del módulo de Falco Scan.",
             "kind": "manga"
         },
         {

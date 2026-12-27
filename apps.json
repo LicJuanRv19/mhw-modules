@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "apps": [
+    {
+      "name": "AniMusik",
+      "tagline": "Openings y Endings",
+      "image": "https://devbreak.work/animusik/logo.png",
+      "url": "https://devbreak.work/animusik"
+    },
+    {
+      "name": "CodeJ",
+      "tagline": "Contenido JAV",
+      "image": "https://devbreak.work/codej/logo.png",
+      "url": "https://devbreak.work/codej"
+    },
+    {
+      "name": "MHW Windows",
+      "tagline": "Aplicación de Windows",
+      "image": "https://devbreak.work/mhw/logo.png",
+      "url": "https://devbreak.work/mhw/windows"
+    }
+  ]
+}

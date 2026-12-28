@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "updatedAt": "2026-12-28T00:59:41.986133900Z",
+    "updatedAt": "2026-12-28T02:17:48.322948200Z",
     "modules": [
         {
             "id": "novelasligeras",
@@ -48,18 +48,18 @@
             "site": "tmohentai.app",
             "author": "MHW",
             "description": "Portada, búsqueda, fichas y lector de TMOHentai.",
-            "version": "1.2.1",
-            "versionCode": 2,
+            "version": "1.2.2",
+            "versionCode": 3,
             "api": 1,
-            "url": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/dist/tmohentai-1.2.1.mhm",
-            "sha256": "030235c837ebcbc4e27b726b3a48fb64b31f67d76146c6f7bc9e3794253636b4",
-            "size": 139609,
-            "sig": "MEYCIQDScVyUQxzqshNesQ94Yg5nTuKK3TnEUW8uE2/Jgqs0pQIhAOCN3hOsZXzol7J8Ml4gVQs//wA87Rl4Ww3DkSUH1e9y",
+            "url": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/dist/tmohentai-1.2.2.mhm",
+            "sha256": "a6598fb47b01a430f169e305b0a8d61d9665afd07463fd9afc3e2d7f98404a76",
+            "size": 139636,
+            "sig": "MEUCIQDymxmuLQC3BpGXEuZ03fHQO7f/+kayy3WQK5CWcF00eAIgW8slOV7Bc3pYCEqKN68axH/Ya88osyZ0GBoNwNzfvVg=",
             "priority": 20,
             "color": "#00E5FF",
             "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/tmohentai.png",
             "critical": false,
-            "changelog": "Nuevo orden en el gestor de módulos.",
+            "changelog": "La búsqueda encuentra todas las obras de la biblioteca y ya no mezcla los tops ni las últimas subidas.",
             "kind": "manga"
         },
         {

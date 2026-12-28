@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "updatedAt": "2026-12-27T23:29:11.385091400Z",
+    "updatedAt": "2026-12-28T00:59:41.986133900Z",
     "modules": [
         {
             "id": "novelasligeras",
@@ -140,6 +140,26 @@
             "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/m440.png",
             "critical": false,
             "changelog": "Nuevo orden en el gestor de módulos.",
+            "kind": "manga"
+        },
+        {
+            "id": "ikuhentai",
+            "name": "IkuHentai",
+            "site": "ikuhentai.net",
+            "author": "MHW",
+            "description": "Mangas y doujins hentai en español: últimos, más vistos, mejor valorados, búsqueda, fichas con géneros y etiquetas, y lector de ikuhentai.net.",
+            "version": "1.0.4",
+            "versionCode": 5,
+            "api": 1,
+            "url": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/dist/ikuhentai-1.0.4.mhm",
+            "sha256": "1b63c30ec795e131db437380fcd43af8b2ae6ec9c1b678c53f96ffac3cc83ce2",
+            "size": 166888,
+            "sig": "MEUCICFbP8JXj/twKbTtOa1lvyuSsaTnK7L97q2FphhGI1uvAiEA2kUebL1xSWYyD//RYXm9V8xapgjI/YkmekZOYbPGrco=",
+            "priority": 60,
+            "color": "#E11D48",
+            "icon": "https://raw.githubusercontent.com/LicJuanRv19/mhw-modules/main/icons/ikuhentai.png",
+            "critical": false,
+            "changelog": "Actualiza las rutas de /mangas-hentai/ a /manga/, las imágenes en /storage/ y mantiene compatibilidad con obras guardadas.",
             "kind": "manga"
         },
         {
